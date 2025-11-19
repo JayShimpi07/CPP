@@ -1,0 +1,3 @@
+Hello, This is a Text File
+We are demonstrating file operations in c++
+This line is appended to the file
